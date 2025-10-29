@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khiva Saroy Restorani - O'zbek Oshxonasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-content">
+            <div class="loader">
+                <div class="loader-inner"></div>
+                <div class="loader-inner"></div>
+            </div>
+            <div class="loading-text" id="loadingText">Yuklanmoqda...</div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="uz">O'Z</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
+    </div>
+
+    <!-- Clock -->
+    <div class="clock" id="clock"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <span data-translate="restaurant_name">Khiva Saroy</span>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <nav class="nav-menu" id="navMenu">
+                    <ul>
+                        <li><a href="#home" data-translate="nav_home">Bosh Sahifa</a></li>
+                        <li><a href="#about" data-translate="nav_about">Biz Haqimizda</a></li>
+                        <li><a href="#menu" data-translate="nav_menu">Menyu</a></li>
+                        <li><a href="#gallery" data-translate="nav_gallery">Galereya</a></li>
+                        <li><a href="#events" data-translate="nav_events">Tadbirlar</a></li>
+                        <li><a href="#contact" data-translate="nav_contact">Aloqa</a></li>
+                    </ul>
+                </nav>
+                <a href="#reservation" class="cta-button" id="reservationBtn" data-translate="nav_reservation">Stol Band Qilish</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 data-translate="hero_title">Khiva Saroy Restorani</h1>
+            <p data-translate="hero_subtitle">O'zbekistonning an'anaviy taomlarini hasrat bilan tayyorlaymiz. Sizni bizning restoranimizda kutamiz!</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="cta-button" data-translate="hero_menu">Menyuni Ko'rish</a>
+                <a href="#reservation" class="cta-button secondary" data-translate="hero_reservation">Stol Band Qilish</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="about_title">Bizning Hikoyamiz</h2>
+                <p data-translate="about_subtitle">1995 yildan beri an'ana va lazzat</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-translate="about_welcome">Khiva Saroyga Xush Kelibsiz</h3>
+                    <p data-translate="about_desc1">1995 yilda tashkil etilgan Khiva Saroy O'zbekistonning an'anaviy taomlarini sizning stolingizga olib keladi. Bizning retseptlarimiz avlodlardan avlodga o'tib, Buyuk Ipak Yo'lining boy oshpazlik merosini saqlab qolgan.</p>
+                    <p data-translate="about_desc2">Har bir taom an'ana, madaniyat va O'zbekiston tanish bo'lgan iliq mehmondo'stlik haqida hikoya qiladi. Bizning oshpazlarimiz esda qolarli ovqatlanish tajribasini yaratish uchun faqat eng yaxshi ingredientlardan foydalanadilar.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-utensils"></i>
+                            <span data-translate="about_feature1">An'anaviy Retseptlar</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span data-translate="about_feature2">Yangi Ingredientlar</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span data-translate="about_feature3">Mukofot Sohibi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80" alt="Restaurant Interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="offers-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="offers_title">Maxsus Takliflar</h2>
+                <p data-translate="offers_subtitle">Eksklyuziv shartnomalar va aksiyalardan foydalaning</p>
+            </div>
+            <div class="offer-cards">
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 data-translate="offer1_title">Hafta Ichi Tushlik Taklifi</h3>
+                    <p data-translate="offer1_desc">Dushanbadan jumagacha soat 11:00 dan 15:00 gacha barcha tushlik menyusi buyurtmalarida 20% chegirma</p>
+                    <a href="#reservation" class="cta-button" data-translate="offer_book">Band Qilish</a>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-wine-glass-alt"></i>
+                    </div>
+                    <h3 data-translate="offer2_title">Chorshanba Kuni Vino Kechasi</h3>
+                    <p data-translate="offer2_desc">Har chorshanba kuni har qanday asosiy taom bilan tanlangan vinolar 50% chegirma</p>
+                    <a href="#reservation" class="cta-button" data-translate="offer_book">Band Qilish</a>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3 data-translate="offer3_title">Tug'ilgan Kun Bayrami</h3>
+                    <p data-translate="offer3_desc">4 kishidan ortiq bo'lgan tug'ilgan kun mehmonlari uchun bepul desert</p>
+                    <a href="#reservation" class="cta-button" data-translate="offer_book">Band Qilish</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="menu_title">Bizning Menyu</h2>
+                <p data-translate="menu_subtitle">O'zbekistonning an'anaviy lazzatlarini kashf eting</p>
+            </div>
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="all" data-translate="menu_all">Hammasi</button>
+                <button class="menu-category-btn" data-category="appetizers" data-translate="menu_appetizers">Istavollar</button>
+                <button class="menu-category-btn" data-category="main" data-translate="menu_main">Asosiy Taomlar</button>
+                <button class="menu-category-btn" data-category="desserts" data-translate="menu_desserts">Desertlar</button>
+                <button class="menu-category-btn" data-category="drinks" data-translate="menu_drinks">Ichimliklar</button>
+            </div>
+            <div class="menu-items" id="menuItemsContainer">
+                <!-- Menu items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="gallery_title">Bizning Galereya</h2>
+                <p data-translate="gallery_subtitle">Restoran, taomlar va tadbirlarimiz haqida vizual sayohat</p>
+            </div>
+
+            <div class="gallery-categories">
+                <button class="category-btn active" data-filter="all" data-translate="gallery_all">Hammasi</button>
+                <button class="category-btn" data-filter="food" data-translate="gallery_food">Taomlar</button>
+                <button class="category-btn" data-filter="interior" data-translate="gallery_interior">Interyer</button>
+                <button class="category-btn" data-filter="events" data-translate="gallery_events">Tadbirlar</button>
+            </div>
+
+            <div class="gallery-container" id="galleryContainer">
+                <!-- Gallery items will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Section -->
+    <section class="chef-section">
+        <div class="container">
+            <div class="chef-container">
+                <div class="chef-image">
+                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Master Chef">
+                </div>
+                <div class="chef-content">
+                    <h2 data-translate="chef_title">Bosh Oshpazimiz Bilan Tanishing</h2>
+                    <p data-translate="chef_desc1">Bosh oshpaz Alimardon an'anaviy o'zbek oshxonasida 20 yildan ortiq tajribaga ega. Toshkentda oshpazlik san'ati bo'yicha tahsil olgan, u har bir taomga an'anaviy lazzatlar va texnikalarni olib keladi.</p>
+                    <p data-translate="chef_desc2">Uning O'zbekistonning boy oshpazlik merosini saqlab qolishga bo'lgan ishtiyoqi oshxonamizdan chiqadigan har bir taomda namoyon bo'ladi. Mukammal oshdan tortib nozik somsalargacha, har bir retsept avlodlardan avlodga o'tgan.</p>
+                    <p class="chef-signature" data-translate="chef_quote">"Ovqat nafaqat ozuqa, balki bizning madaniyatimiz va an'analarimiz haqidagi hikoyadir."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section" id="events">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="events_title">Kelgusi Tadbirlar</h2>
+                <p data-translate="events_subtitle">Maxsus ovqatlanish tajribalari uchun bizga qo'shiling</p>
+            </div>
+            <div class="events-container">
+                <div class="event-card">
+                    <div class="event-date">
+                        <p data-translate="event1_date">Har Juma</p>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-translate="event1_title">An'anaviy Musiqa Kechasi</h3>
+                        <p data-translate="event1_desc">Ovqatlanish paytida o'zbek xalq musiqasining jonli ijrolaridan bahramand bo'ling. Dutor va doira kabi an'anaviy asboblar bilan.</p>
+                        <a href="#reservation" class="cta-button" data-translate="event_book">Stol Band Qilish</a>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <p data-translate="event2_date">15 Oktyabr</p>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-translate="event2_title">Osh Festivali</h3>
+                        <p data-translate="event2_desc">O'zbekistonning milliy taomini 5 xil mintaqaviy osh navlari bilan maxsus menyu bilan nishonlang.</p>
+                        <a href="#reservation" class="cta-button" data-translate="event_book">Stol Band Qilish</a>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">
+                        <p data-translate="event3_date">5 Noyabr</p>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-translate="event3_title">Vino Juftlash Kechasi</h3>
+                        <p data-translate="event3_desc">Markaziy Osiyo va undan tashqaridagi mukammal juftlashtirilgan vinolar bilan tayyorlangan 5 kursli menyu.</p>
+                        <a href="#reservation" class="cta-button" data-translate="event_book">Stol Band Qilish</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="testimonials_title">Mehmonlarimiz Nima Deydilar</h2>
+            </div>
+            <div class="testimonial-container">
+                <div class="testimonial">
+                    <p data-translate="testimonial1_text">"Khiva Saroydagi ovqat meni Toshkentdagi buvimning oshxonasiga qaytardi. Lazzatlar an'anaviy va atmosfera iliq va taklifnoma."</p>
+                    <div class="testimonial-author" data-translate="testimonial1_author">- Aziza R.</div>
+                </div>
+                <div class="testimonial">
+                    <p data-translate="testimonial2_text">"Biz bu erda yilligimizni nishonladik va xodimlar buni maxsus qilish uchun kundalik vazifalaridan tashqariga chiqishdi. Osh O'zbekistondan tashqarida yegan eng yaxshi osh edi!"</p>
+                    <div class="testimonial-author" data-translate="testimonial2_author">- Mark T.</div>
+                </div>
+                <div class="testimonial">
+                    <p data-translate="testimonial3_text">"Shashlik mukammal grilda pishirilgan va somsa bolalik xotiralarini qaytardi. Oila bilan yana kelishimni kutolmayman!"</p>
+                    <div class="testimonial-author" data-translate="testimonial3_author">- Nodira S.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="contact_title">Biz Bilan Bog'laning</h2>
+                <p data-translate="contact_subtitle">Sizdan xabar olishni istardik</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-translate="contact_getintouch">Bog'lanish</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="contact_address">Manzil</h4>
+                            <p data-translate="contact_address_value">123 Markaziy Ko'cha, Toshkent, O'zbekiston</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="contact_phone">Telefon</h4>
+                            <p data-translate="contact_phone_value">+998 71 123 4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="contact_email">Email</h4>
+                            <p data-translate="contact_email_value">info@khivasaroy.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-translate="contact_hours">Ish Vaqtlari</h4>
+                            <p data-translate="contact_hours_value">Dushanba - Yakshanba: 11:00 - 23:00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 data-translate="contact_sendmessage">Bizga Xabar Yuboring</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="contactName" placeholder="Ismingiz" data-translate="contact_name_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" placeholder="Emailingiz" data-translate="contact_email_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="contactSubject" placeholder="Mavzu" data-translate="contact_subject_placeholder" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" placeholder="Xabaringiz" data-translate="contact_message_placeholder" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button" data-translate="contact_send">Xabar Yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 data-translate="footer_restaurant">Khiva Saroy</h3>
+                    <p data-translate="footer_desc">Shaharning markazida O'zbekistonning an'anaviy ta'mini his eting. An'anaviy retseptlar, iliq mehmondo'stlik va unutilmas ovqatlanish tajribasi.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 data-translate="footer_quicklinks">Tez Havolalar</h3>
+                    <ul>
+                        <li><a href="#home" data-translate="nav_home">Bosh Sahifa</a></li>
+                        <li><a href="#about" data-translate="nav_about">Biz Haqimizda</a></li>
+                        <li><a href="#menu" data-translate="nav_menu">Menyu</a></li>
+                        <li><a href="#gallery" data-translate="nav_gallery">Galereya</a></li>
+                        <li><a href="#events" data-translate="nav_events">Tadbirlar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 data-translate="footer_contact">Aloqa Ma'lumotlari</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-translate="footer_address">123 Markaziy Ko'cha, Toshkent</span></li>
+                        <li><i class="fas fa-phone"></i> <span data-translate="footer_phone">+998 71 123 4567</span></li>
+                        <li><i class="fas fa-envelope"></i> <span data-translate="footer_email">info@khivasaroy.com</span></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 data-translate="footer_hours">Ish Vaqtlari</h3>
+                    <ul>
+                        <li data-translate="footer_hours1">Dushanba - Payshanba: 11:00 - 22:00</li>
+                        <li data-translate="footer_hours2">Juma - Shanba: 11:00 - 23:00</li>
+                        <li data-translate="footer_hours3">Yakshanba: 12:00 - 21:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p data-translate="footer_copyright">&copy; 2023 Khiva Saroy Restorani. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2 data-translate="modal_title">Stol Band Qilish</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name" data-translate="modal_name">To'liq Ism</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" data-translate="modal_email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone" data-translate="modal_phone">Telefon Raqami</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="date" data-translate="modal_date">Sana</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <div class="form-group">
+                    <label for="time" data-translate="modal_time">Vaqt</label>
+                    <select id="time" name="time" required>
+                        <option value="" data-translate="modal_time_select">Vaqtni Tanlang</option>
+                        <option value="17:00">17:00</option>
+                        <option value="17:30">17:30</option>
+                        <option value="18:00">18:00</option>
+                        <option value="18:30">18:30</option>
+                        <option value="19:00">19:00</option>
+                        <option value="19:30">19:30</option>
+                        <option value="20:00">20:00</option>
+                        <option value="20:30">20:30</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="guests" data-translate="modal_guests">Mehmonlar Soni</label>
+                    <select id="guests" name="guests" required>
+                        <option value="" data-translate="modal_guests_select">Mehmonlarni Tanlang</option>
+                        <option value="1" data-translate="modal_guest1">1 Kishi</option>
+                        <option value="2" data-translate="modal_guest2">2 Kishi</option>
+                        <option value="3" data-translate="modal_guest3">3 Kishi</option>
+                        <option value="4" data-translate="modal_guest4">4 Kishi</option>
+                        <option value="5" data-translate="modal_guest5">5 Kishi</option>
+                        <option value="6" data-translate="modal_guest6">6 Kishi</option>
+                        <option value="7" data-translate="modal_guest7">7 Kishi</option>
+                        <option value="8" data-translate="modal_guest8">8 Kishi</option>
+                        <option value="9" data-translate="modal_guest9">9+ Kishi</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="special-requests" data-translate="modal_requests">Maxsus So'rovlar</label>
+                    <textarea id="special-requests" name="special-requests" rows="3"></textarea>
+                </div>
+                <div class="loading-spinner" id="loadingSpinner">
+                    <div class="spinner"></div>
+                </div>
+                <div class="success-message" id="successMessage" data-translate="modal_success">
+                    Sizning band qilishingiz muvaffaqiyatli yuborildi! Tasdiqlash uchun siz bilan tez orada bog'lanamiz.
+                </div>
+                <button type="submit" class="cta-button" data-translate="modal_book">Band Qilish</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
